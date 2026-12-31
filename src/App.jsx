@@ -3,22 +3,22 @@ import logo from "./assets/logo.png";
 
 // ─── PRODUCTS DATA (16 items) ─────────────────────────────────────────────────
 const PRODUCTS = [
-  { id: 1,  name: "Ilesa Tech Top",        price: 18500, description: "Vibrant hand made Top. Reflects tech incredibilities.", image: "https://images.unsplash.com/photo-1594938298603-c8148c4b4b4f?w=600&h=600&fit=crop", category: "Dresses",     badge: "Best Seller", rating: 4.9, reviews: 142 },
-  { id: 2,  name: "Ilesa Tech truckers hat",       price: 32000, description: "Premium embroidered senator two-piece, flowing sleeves, royal finish.", image: "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=600&h=600&fit=crop", category: "Men",         badge: "New",         rating: 4.7, reviews: 58  },
-  { id: 3,  name: "Ilesa Tech Beanie",     price: 22000, description: "Classic Yoruba iro and buba in rich aso-oke fabric with matching gele.", image: "https://images.unsplash.com/photo-1583846783214-7229a91b20ed?w=600&h=600&fit=crop", category: "Women",       badge: null,          rating: 4.8, reviews: 203 },
-  { id: 4,  name: "Ilesa Tech Umbrella",       price: 14500, description: "Soft cotton kaftan with geometric embroidery at neckline and cuffs.", image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&h=600&fit=crop", category: "Unisex",      badge: "Hot",         rating: 4.6, reviews: 89  },
-  { id: 5,  name: "Ilesa Tech Gloves",        price: 9800,  description: "Breathable linen dashiki with traditional embroidered pattern, relaxed fit.", image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&h=600&fit=crop", category: "Men",         badge: null,          rating: 4.5, reviews: 77  },
-  { id: 6,  name: "Ilesa Tech Tank Top",     price: 11200, description: "Fitted peplum blouse in bold Ankara wax print, flattering A-line flare.", image: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&h=600&fit=crop", category: "Women",       badge: "Sale",        rating: 4.4, reviews: 61  },
-  { id: 7,  name: "Ilesa Tech Pen",  price: 13500, description: "Indigo adire-dyed wide-leg trousers, elasticated waist, relaxed silhouette.", image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&h=600&fit=crop", category: "Unisex",      badge: null,          rating: 4.7, reviews: 94  },
-  { id: 8,  name: "Ilesa Tech Jotter",        price: 7500,  description: "Handwoven kente-inspired stole, versatile styling for any occasion.", image: "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&h=600&fit=crop", category: "Accessories", badge: "New",         rating: 4.8, reviews: 115 },
-  { id: 9,  name: "Ilesa Tech Cargo Shorts",        price: 28000, description: "Majestic grand boubou in embroidered organza, perfect for ceremonies.", image: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=600&fit=crop", category: "Women",       badge: "Hot",         rating: 4.9, reviews: 178 },
-  { id: 10, name: "Ilesa Tech Hand-Beaded Belt",      price: 8900,  description: "Bold Ankara-print cargo shorts with deep pockets and adjustable waistband.", image: "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=600&h=600&fit=crop", category: "Men",         badge: null,          rating: 4.3, reviews: 44  },
-  { id: 11, name: "Ilesa Tech Co-ord Set",     price: 6500,  description: "Traditional Yoruba fila cap with intricate hand embroidery, multiple colours.", image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&h=600&fit=crop", category: "Accessories", badge: null,          rating: 4.6, reviews: 132 },
-  { id: 12, name: "Ilesa Tech Sleeves",      price: 24500, description: "Floor-length chiffon maxi layered over Ankara-print inner, elegant drape.", image: "https://images.unsplash.com/photo-1496217590455-aa63a8550c23?w=600&h=600&fit=crop", category: "Dresses",     badge: "Best Seller", rating: 4.9, reviews: 217 },
-  { id: 13, name: "Ilesa Tech Jean",    price: 19800, description: "Matching crop top and wide-leg trousers in geometric ogee wax-print fabric.", image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&h=600&fit=crop", category: "Women",       badge: null,          rating: 4.5, reviews: 69  },
-  { id: 14, name: "Ilesa Tech Watch",         price: 5200,  description: "Artisan hand-beaded waist belt in multi-colour pattern, adjustable fit.", image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop", category: "Accessories", badge: "Sale",        rating: 4.4, reviews: 38  },
-  { id: 15, name: "Ilesa Tech Bangles",        price: 12000, description: "Men's batik-dyed casual shirt, relaxed cut, breathable cotton, short sleeves.", image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=600&fit=crop", category: "Men",         badge: "New",         rating: 4.6, reviews: 83  },
-  { id: 16, name: "Ilesa Tech Suspenders",      price: 9200,  description: "Faux-suede clutch with Ankara fabric panel, gold zip, wrist strap included.", image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=600&fit=crop", category: "Accessories", badge: null,          rating: 4.7, reviews: 101 },
+  { id: 1,  name: "Ilesa Tech T-Shirt",        price: 18500, description: "Black crew-neck T-shirt with a bold lime Ilesa print.", image: import.meta.env.BASE_URL + "products/1.jpg", category: "Clothing", badge: "Best Seller", rating: 4.9, reviews: 142 },
+  { id: 2,  name: "Ilesa Tech Trucker Hat",       price: 32000, description: "Two-tone trucker cap with a curved peak and mesh back.", image: import.meta.env.BASE_URL + "products/2.jpg", category: "Accessories", badge: "New",         rating: 4.7, reviews: 58  },
+  { id: 3,  name: "Ilesa Tech Beanie",     price: 22000, description: "Ribbed lime beanie with a folded cuff and woven logo patch.", image: import.meta.env.BASE_URL + "products/3.jpg", category: "Accessories", badge: null,          rating: 4.8, reviews: 203 },
+  { id: 4,  name: "Ilesa Tech Umbrella",       price: 14500, description: "Black umbrella with a curved handle and white Ilesa logo.", image: import.meta.env.BASE_URL + "products/4.jpg", category: "Accessories", badge: "Hot",         rating: 4.6, reviews: 89  },
+  { id: 5,  name: "Ilesa Tech Gloves",        price: 9800,  description: "Black gloves with adjustable cuffs and lime accents.", image: import.meta.env.BASE_URL + "products/5.jpg", category: "Accessories", badge: null,          rating: 4.5, reviews: 77  },
+  { id: 6,  name: "Ilesa Tech Tank Top",     price: 11200, description: "White scoop-neck tank with a small chest logo.", image: import.meta.env.BASE_URL + "products/6.jpg", category: "Clothing", badge: "Sale",        rating: 4.4, reviews: 61  },
+  { id: 7,  name: "Ilesa Tech Pen",  price: 13500, description: "Black click pen with silver trim and a pocket clip.", image: import.meta.env.BASE_URL + "products/7.jpg", category: "Stationery", badge: null,          rating: 4.7, reviews: 94  },
+  { id: 8,  name: "Ilesa Tech Jotter",        price: 7500,  description: "Lime hardcover notebook with an elastic closure and ribbon marker.", image: import.meta.env.BASE_URL + "products/8.jpg", category: "Stationery", badge: "New",         rating: 4.8, reviews: 115 },
+  { id: 9,  name: "Ilesa Tech Cargo Shorts",        price: 28000, description: "Olive cargo shorts with a drawstring waist and flap pockets.", image: import.meta.env.BASE_URL + "products/9.jpg", category: "Clothing", badge: "Hot",         rating: 4.9, reviews: 178 },
+  { id: 10, name: "Ilesa Tech Hand-Beaded Belt",      price: 8900,  description: "Beaded belt in olive, cream and black with a brass-tone buckle.", image: import.meta.env.BASE_URL + "products/10.jpg", category: "Accessories", badge: null,          rating: 4.3, reviews: 44  },
+  { id: 11, name: "Ilesa Tech Co-ord Set",     price: 6500,  description: "Matching black camp shirt and shorts with subtle logo accents.", image: import.meta.env.BASE_URL + "products/11.jpg", category: "Clothing", badge: null,          rating: 4.6, reviews: 132 },
+  { id: 12, name: "Ilesa Tech Sleeves",      price: 24500, description: "A pair of black arm sleeves with lime and white detailing.", image: import.meta.env.BASE_URL + "products/12.jpg", category: "Accessories", badge: "Best Seller", rating: 4.9, reviews: 217 },
+  { id: 13, name: "Ilesa Tech Jeans",    price: 19800, description: "Blue denim jeans with contrast stitching and an Ilesa patch.", image: import.meta.env.BASE_URL + "products/13.jpg", category: "Clothing", badge: null,          rating: 4.5, reviews: 69  },
+  { id: 14, name: "Ilesa Tech Watch",         price: 5200,  description: "Black analog watch with a matching link bracelet and lime second hand.", image: import.meta.env.BASE_URL + "products/14.jpg", category: "Accessories", badge: "Sale",        rating: 4.4, reviews: 38  },
+  { id: 15, name: "Ilesa Tech Bangles",        price: 12000, description: "Three gold-tone bangles with contrasting textures.", image: import.meta.env.BASE_URL + "products/15.jpg", category: "Accessories", badge: "New",         rating: 4.6, reviews: 83  },
+  { id: 16, name: "Ilesa Tech Suspenders",      price: 9200,  description: "Adjustable black Y-back suspenders with silver-tone clips.", image: import.meta.env.BASE_URL + "products/16.jpg", category: "Accessories", badge: null,          rating: 4.7, reviews: 101 },
 ];
 
 const CATEGORIES = ["All", ...Array.from(new Set(PRODUCTS.map(p => p.category)))];
@@ -26,7 +26,7 @@ const CATEGORIES = ["All", ...Array.from(new Set(PRODUCTS.map(p => p.category)))
 const SAMPLE_REVIEWS = [
   { id: 1, user: "Bhadmus Mercy Damilare.", avatar: "B", rating: 5, text: "Absolutely love this product. Build quality is exceptional and it works exactly as described.", date: "Feb 2025" },
   { id: 2, user: "Bhadmus Boluwaife Bhadmus.", avatar: "B", rating: 4, text: "Great value for the price. Shipping was fast and packaging was secure. Would buy again.", date: "Jan 2025" },
-  { id: 3, user: "Bhadmus Grace ", avatar: "B", rating: 5, text: "This exceeded my expectations. Setup took under 5 minutes and it's been flawless since.", date: "Mar 2025" },
+  { id: 3, user: "Bhadmus Grace ", avatar: "B", rating: 5, text: "This exceeded my expectations. The finish looks great in person.", date: "Mar 2025" },
 ];
 
 // ─── THEMES ───────────────────────────────────────────────────────────────────
@@ -34,13 +34,13 @@ const THEMES = {
   dark: {
     bg: "#080809", bg2: "#0e0e10", bg3: "#141416", card: "#0f0f11",
     border: "rgba(255,255,255,0.06)", borderHover: "rgba(175,229,7,0.25)",
-    text: "#f2f2f4", muted: "#6b6b7a", accent: "#afe507", accent2: "#47d4ff",
+    text: "#f2f2f4", muted: "#a3a3af", accent: "#afe507", accent2: "#47d4ff",
     red: "#ff5555", navBg: "rgba(8,8,9,0.92)", textInverse: "#080809",
   },
   light: {
     bg: "#fafafa", bg2: "#f2f2f0", bg3: "#e8e8e4", card: "#ffffff",
     border: "rgba(0,0,0,0.08)", borderHover: "rgba(0,0,0,0.2)",
-    text: "#0a0a0c", muted: "#72727e", accent: "#1a1a2e", accent2: "#0055bb",
+    text: "#0a0a0c", muted: "#60606d", accent: "#1a1a2e", accent2: "#0055bb",
     red: "#cc2222", navBg: "rgba(250,250,250,0.94)", textInverse: "#fafafa",
   },
 };
@@ -130,7 +130,7 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
         <button onClick={() => navigate("home")} style={{ background:"none", border:"none", cursor:"pointer", display:"flex", alignItems:"center", gap:8, flexShrink:0 }}>
           <img src={logo} alt="logo" style={{ width:32, height:32, objectFit:"cover", borderRadius:7, flexShrink:0 }} />
           <span style={{ fontFamily:"'Poppins',sans-serif", fontWeight:900, fontSize:15, color:t.accent, letterSpacing:"-0.03em", whiteSpace:"nowrap" }}>
-            IlesaTechShop<span style={{ color: t.accent }}>.</span>
+            Ilesa Tech<span style={{ color: t.accent }}>.</span>
           </span>
         </button>
 
@@ -145,7 +145,7 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
                 padding:"6px 13px", borderRadius:8, transition:"all 0.2s",
               }}>{l.label}</button>
             ))}
-            <button onClick={() => navigate("cart")} style={{
+            <button aria-label="Cart" onClick={() => navigate("cart")} style={{
               background: page==="cart" ? `${t.accent}18` : "none", border:"none", cursor:"pointer",
               fontFamily:"'Poppins',sans-serif", fontWeight:500, fontSize:14,
               color: page==="cart" ? t.accent : t.muted,
@@ -193,7 +193,7 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
                   transition:"all 0.25s ease",
                   boxShadow: signInHovered ? `0 0 16px ${t.accent}50` : "none",
                   transform: signInHovered ? "translateY(-1px)" : "translateY(0)",
-                }}>Sign In</button>
+                }}>Demo</button>
             )}
           </div>
         )}
@@ -201,7 +201,7 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
         {/* ── Mobile right: cart + sign in + hamburger (shown only on mobile) ── */}
         {isMobile && (
           <div style={{ display:"flex", alignItems:"center", gap:6 }}>
-            <button onClick={() => navigate("cart")} style={{ background:"none", border:"none", cursor:"pointer", color: page==="cart" ? t.accent : t.muted, position:"relative", padding:6, display:"flex" }}>
+            <button aria-label="Cart" onClick={() => navigate("cart")} style={{ background:"none", border:"none", cursor:"pointer", color: page==="cart" ? t.accent : t.muted, position:"relative", padding:6, display:"flex" }}>
               <span style={{ animation: cartBouncing ? "cartPop 0.4s ease" : "none", display:"flex" }}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                   <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
@@ -226,10 +226,10 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
                 fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:11,
                 letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer",
                 whiteSpace:"nowrap",
-              }}>Sign In</button>
+              }}>Demo</button>
             )}
 
-            <button onClick={() => setMenuOpen(o => !o)} style={{ background:"none", border:"none", cursor:"pointer", color: t.text, padding:6, display:"flex" }}>
+            <button aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(o => !o)} style={{ background:"none", border:"none", cursor:"pointer", color: t.text, padding:6, display:"flex" }}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"
                 style={{ transition:"transform 0.3s ease", transform: menuOpen ? "rotate(90deg)" : "rotate(0deg)" }}>
                 {menuOpen
@@ -319,184 +319,23 @@ function Navbar({ page, setPage, cartCount, cartBouncing, theme, toggleTheme, us
 }
 
 // ─── LOGIN MODAL ──────────────────────────────────────────────────────────────
-function LoginModal({ onClose, onLogin, t, theme }) {
-  const [tab, setTab] = useState("login");
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
-  const [error, setError] = useState("");
-  const [socialLoading, setSocialLoading] = useState(null); // "google"|"facebook"|"x"
-
-  const iStyle = {
-    width:"100%", background: t.bg2, border:`1px solid ${t.border}`,
-    borderRadius:10, padding:"11px 14px", color: t.text,
-    fontSize:14, fontFamily:"'Poppins',sans-serif", outline:"none", transition:"border-color 0.2s",
-  };
-
-  const handleSubmit = () => {
-    if (!email || !password) { setError("Please fill all fields."); return; }
-    if (tab === "signup" && !name) { setError("Please enter your name."); return; }
-    onLogin({ name: tab === "signup" ? name : email.split("@")[0], email, avatar: null });
-    onClose();
-  };
-
-  const handleSocial = (provider) => {
-    setSocialLoading(provider);
-    const fakeProfiles = {
-      google:   { name: "Demo User", email: "demo@gmail.com",    avatar: "G", color: "#ea4335" },
-      facebook: { name: "Demo User", email: "demo@facebook.com", avatar: "f", color: "#1877f2" },
-      x:        { name: "Demo User", email: "demo@x.com",        avatar: "𝕏", color: "#000000" },
-    };
-    setTimeout(() => {
-      onLogin({ ...fakeProfiles[provider], provider });
-      onClose();
-    }, 1400);
-  };
-
-  const SOCIALS = [
-    {
-      id: "google",
-      label: "Continue with Google",
-      color: "#fff",
-      textColor: "#3c4043",
-      border: "rgba(0,0,0,0.18)",
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 24 24">
-          <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-          <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-          <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
-          <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
-        </svg>
-      ),
-    },
-    {
-      id: "facebook",
-      label: "Continue with Facebook",
-      color: "#1877f2",
-      textColor: "#fff",
-      border: "transparent",
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff">
-          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-        </svg>
-      ),
-    },
-    {
-      id: "x",
-      label: "Continue with X",
-      color: theme === "dark" ? "#fff" : "#000",
-      textColor: theme === "dark" ? "#000" : "#fff",
-      border: "transparent",
-      icon: (
-        <svg width="16" height="16" viewBox="0 0 24 24" fill={theme === "dark" ? "#000" : "#fff"}>
-          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.254 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-        </svg>
-      ),
-    },
-  ];
-
+function LoginModal({ onClose, onLogin, t }) {
+  const dialog = useRef(null);
+  useEffect(() => { dialog.current.showModal(); }, []);
   return (
-    <div onClick={onClose} style={{
-      position:"fixed", inset:0, zIndex:500,
-      background:"rgba(0,0,0,0.65)", backdropFilter:"blur(6px)",
-      display:"flex", alignItems:"center", justifyContent:"center", padding:20,
-      overflowY:"auto",
-    }}>
-      <div onClick={e => e.stopPropagation()} style={{
-        background: t.card, border:`1px solid ${t.border}`,
-        borderRadius:20, padding:32, width:"100%", maxWidth:400,
-        animation:"modalIn 0.25s ease", margin:"auto",
+    <dialog ref={dialog} onCancel={onClose} style={{margin:"auto",width:"min(90%,380px)",padding:24,borderRadius:18,background:t.card,color:t.text,border:"1px solid "+t.border}}>
+      <form onSubmit={e => {
+        e.preventDefault();
+        onLogin({name:e.currentTarget.elements.nickname.value.trim()});
+        onClose();
       }}>
-        {/* Close button */}
-        <div style={{ display:"flex", justifyContent:"flex-end", marginBottom:4 }}>
-          <button onClick={onClose} style={{ background:"none", border:"none", cursor:"pointer", color:t.muted, padding:4, borderRadius:6, display:"flex" }}>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-        </div>
-
-        {/* Tab switcher */}
-        <div style={{ display:"flex", gap:4, marginBottom:24, background: t.bg2, borderRadius:10, padding:4 }}>
-          {["login","signup"].map(tb => (
-            <button key={tb} onClick={() => { setTab(tb); setError(""); }} style={{
-              flex:1, padding:8, borderRadius:7, border:"none", cursor:"pointer",
-              background: tab===tb ? t.card : "transparent",
-              color: tab===tb ? t.text : t.muted,
-              fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:13,
-              letterSpacing:"0.03em", transition:"all 0.2s",
-            }}>{tb==="login" ? "Sign In" : "Sign Up"}</button>
-          ))}
-        </div>
-
-        <h2 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:22, marginBottom:4, letterSpacing:"-0.02em", color: t.text }}>
-          {tab==="login" ? "Welcome back" : "Create account"}
-        </h2>
-        <p style={{ color: t.muted, fontSize:13, marginBottom:22 }}>
-          {tab==="login" ? "Sign in to your Ilesa account." : "Join thousands of fashion lovers."}
-        </p>
-
-        {/* ── Social buttons ── */}
-        <div style={{ display:"flex", flexDirection:"column", gap:10, marginBottom:20 }}>
-          {SOCIALS.map(s => (
-            <button key={s.id} onClick={() => handleSocial(s.id)} disabled={!!socialLoading} style={{
-              width:"100%", display:"flex", alignItems:"center", justifyContent:"center", gap:10,
-              background: s.color, color: s.textColor,
-              border:`1px solid ${s.border}`, borderRadius:11, padding:"11px 16px",
-              fontFamily:"'Poppins',sans-serif", fontWeight:600, fontSize:14,
-              cursor: socialLoading ? "not-allowed" : "pointer",
-              opacity: socialLoading && socialLoading !== s.id ? 0.5 : 1,
-              transition:"all 0.2s", position:"relative", overflow:"hidden",
-            }}>
-              {socialLoading === s.id ? (
-                <>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" style={{ animation:"spin 0.7s linear infinite" }}>
-                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
-                  </svg>
-                  Connecting…
-                </>
-              ) : (
-                <>{s.icon} {s.label}</>
-              )}
-            </button>
-          ))}
-        </div>
-
-        {/* Divider */}
-        <div style={{ display:"flex", alignItems:"center", gap:12, marginBottom:20 }}>
-          <div style={{ flex:1, height:1, background: t.border }}/>
-          <span style={{ fontSize:12, color:t.muted, whiteSpace:"nowrap" }}>or continue with email</span>
-          <div style={{ flex:1, height:1, background: t.border }}/>
-        </div>
-
-        {/* Email/password fields */}
-        <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
-          {tab === "signup" && (
-            <input style={iStyle} placeholder="Full name" value={name} onChange={e => setName(e.target.value)}
-              onFocus={e => e.target.style.borderColor=t.accent} onBlur={e => e.target.style.borderColor=t.border}/>
-          )}
-          <input style={iStyle} type="email" placeholder="Email address" value={email} onChange={e => setEmail(e.target.value)}
-            onFocus={e => e.target.style.borderColor=t.accent} onBlur={e => e.target.style.borderColor=t.border}/>
-          <input style={iStyle} type="password" placeholder="Password" value={password} onChange={e => setPassword(e.target.value)}
-            onFocus={e => e.target.style.borderColor=t.accent} onBlur={e => e.target.style.borderColor=t.border}/>
-        </div>
-
-        {error && <p style={{ color: t.red, fontSize:12, marginTop:10 }}>{error}</p>}
-
-        <button onClick={handleSubmit} style={{
-          width:"100%", marginTop:16, background: t.accent, color: t.textInverse,
-          border:"none", borderRadius:8, padding:"13px",
-          fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:14,
-          letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer",
-        }}>{tab==="login" ? "Sign In →" : "Create Account →"}</button>
-
-        <p style={{ textAlign:"center", fontSize:12, color: t.muted, marginTop:16 }}>
-          {tab==="login" ? "No account? " : "Already have one? "}
-          <button onClick={() => setTab(tab==="login"?"signup":"login")} style={{
-            background:"none", border:"none", cursor:"pointer",
-            color: t.accent, fontWeight:600, fontSize:12,
-          }}>{tab==="login" ? "Sign up" : "Sign in"}</button>
-        </p>
-      </div>
-    </div>
+        <h2>Demo profile</h2>
+        <p style={{margin:"14px 0",lineHeight:1.5}}>Choose a display name to try reviews. Your reviews stay in this browser.</p>
+        <input autoFocus name="nickname" aria-label="Display name" placeholder="Display name" required pattern=".*[^ ]+.*" maxLength={28} style={{width:"100%",padding:12,background:t.bg,border:"1px solid "+t.border,borderRadius:8}}/>
+        <button className="action">Continue</button>
+        <button type="button" onClick={onClose} style={{background:"none",border:0,color:t.text,padding:14}}>Cancel</button>
+      </form>
+    </dialog>
   );
 }
 
@@ -532,7 +371,7 @@ function ProductCard({ product, onAddToCart, onView, index, wishlist, toggleWish
       ref={ref}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onClick={() => onView(product)}
+      className="product-card"       onClick={() => onView(product)}
       style={{
         opacity: visible ? 1 : 0,
         transform: visible
@@ -546,11 +385,12 @@ function ProductCard({ product, onAddToCart, onView, index, wishlist, toggleWish
         display:"flex", flexDirection:"column",
       }}
     >
-      <div style={{ position:"relative", paddingBottom:"72%", overflow:"hidden", background: t.bg3 }}>
+      <div style={{ position:"relative", paddingBottom:"100%", overflow:"hidden", background: t.bg3 }}>
+        <button aria-label={"View "+product.name} style={{border:0,position:"absolute",inset:0,width:"100%",height:"100%"}}>
         <img src={product.image} alt={product.name} style={{
           position:"absolute", inset:0, width:"100%", height:"100%", objectFit:"cover",
           transition:"transform 0.5s ease", transform: hovered ? "scale(1.07)" : "scale(1)",
-        }}/>
+        }}/></button>
         {product.badge && (
           <span style={{
             position:"absolute", top:8, left:8, padding:"2px 8px", borderRadius:5,
@@ -561,7 +401,7 @@ function ProductCard({ product, onAddToCart, onView, index, wishlist, toggleWish
             backdropFilter:"blur(8px)",
           }}>{product.badge}</span>
         )}
-        <button onClick={e => { e.stopPropagation(); toggleWishlist(product.id); }} style={{
+        <button aria-label={"Save "+product.name} aria-pressed={isWished} onClick={e => { e.stopPropagation(); toggleWishlist(product.id); }} style={{
           position:"absolute", top:8, right:8, width:28, height:28, borderRadius:"50%",
           border:"none", cursor:"pointer",
           display:"flex", alignItems:"center", justifyContent:"center",
@@ -584,7 +424,7 @@ function ProductCard({ product, onAddToCart, onView, index, wishlist, toggleWish
           </div>
         </div>
         <h3 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:12, color: t.text, lineHeight:1.3, letterSpacing:"-0.01em" }}>{product.name}</h3>
-        <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", marginTop:"auto", paddingTop:6 }}>
+        <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", marginTop:"auto", paddingTop:6, flexWrap:"wrap", gap:6 }}>
           <span style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:14, color: t.text, letterSpacing:"-0.02em" }}>
             {"₦" + product.price.toLocaleString("en-NG")}
           </span>
@@ -613,8 +453,8 @@ function ProductCard({ product, onAddToCart, onView, index, wishlist, toggleWish
 function Hero({ setPage, theme, t }) {
   const [shopHovered, setShopHovered] = useState(false);
   const [learnHovered, setLearnHovered] = useState(false);
-  const stats = [{ n:"16+", l:"Products" },{ n:"4.7★", l:"Rating" },{ n:"2K+", l:"Customers" },{ n:"₦0", l:"Ship ₦50k+" }];
-  const tickerItems = ["New Arrivals","Free Shipping over ₦50k","African Fashion","Quality Merch","Ankara Styles","Limited Drops","Fresh Fits","Ilesa Store"];
+  const stats = [{ n:"16", l:"Products" },{ n:"3", l:"Collections" },{ n:"₦50k+", l:"Free shipping" }];
+  const tickerItems = ["New Arrivals","Free Shipping over ₦50k","Community Merch","Quality Merch","Everyday Essentials","Limited Drops","Fresh Fits","Ilesa Store"];
   return (
     <>
     <div style={{ width:"100%", background: theme==="dark" ? "#080809" : "#fafafa", borderBottom:`1px solid ${t.border}` }}>
@@ -632,26 +472,27 @@ function Hero({ setPage, theme, t }) {
         background:`radial-gradient(circle,${t.accent}0e 0%,transparent 60%)`,
         animation:"orb 20s ease-in-out infinite" }}/>
 
-      <div style={{ maxWidth:720, position:"relative", zIndex:1 }}>
+      <img className="featured" src={PRODUCTS[0].image} alt="" />
+      <div style={{ maxWidth:580, position:"relative", zIndex:1 }}>
         {/* Eyebrow label */}
         <div className="fade-up" style={{ display:"inline-flex", alignItems:"center", gap:8, marginBottom:24 }}>
           <div style={{ width:5, height:5, borderRadius:"50%", background:t.accent, animation:"pulse 2s infinite" }}/>
           <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:11, fontWeight:500, letterSpacing:"0.14em", textTransform:"uppercase", color:t.muted }}>
-            Ilesa Fashion Store — New Arrivals
+            Ilesa Tech Store · Portfolio demo
           </span>
         </div>
 
         <h1 className="fade-up" style={{
           fontFamily:"'Poppins',sans-serif", fontWeight:900,
-          fontSize:"clamp(38px,6vw,76px)", letterSpacing:"-0.04em",
+          fontSize:"clamp(38px,5.6vw,72px)", letterSpacing:"-0.04em",
           lineHeight:1.0, color:t.text, marginBottom:20, animationDelay:"0.06s",
         }}>
-          I'am actually proud to be a tech personal yeah...<br/>
+          Proudly Ilesa.<br/>
           <span style={{ color:t.accent }}>Show it off.</span>
         </h1>
 
         <p className="fade-up" style={{ color:t.muted, fontSize:17, lineHeight:1.7, maxWidth:480, marginBottom:36, animationDelay:"0.12s", fontFamily:"'DM Sans',sans-serif", fontWeight:400 }}>
-          From sleek hoodies to stylish tees, every piece of Ilesa Tech Community merch is designed for comfort, quality, and pride. Perfect for coding marathons, meetups, or simply showing off your tech passion.
+          Wear your community colours. Explore Ilesa Tech apparel, accessories and desk essentials for meetups and everyday life.
         </p>
 
         <div className="fade-up hero-ctas" style={{ display:"flex", gap:14, flexWrap:"wrap", animationDelay:"0.18s" }}>
@@ -737,9 +578,10 @@ function Home({ onAddToCart, onViewProduct, wishlist, toggleWishlist, t, theme, 
 
   const filtered = useMemo(() => {
     let list = [...PRODUCTS];
-    if (activeCategory !== "All") list = list.filter(p => p.category === activeCategory);
+    if (activeCategory === "Saved") list = list.filter(p => wishlist.includes(p.id));
+    else     if (activeCategory !== "All") list = list.filter(p => p.category === activeCategory);
     if (search.trim()) {
-      const q = search.toLowerCase();
+      const q = search.trim().toLowerCase();
       list = list.filter(p => p.name.toLowerCase().includes(q) || p.description.toLowerCase().includes(q));
     }
     if (sortBy === "price-asc") list.sort((a,b) => a.price-b.price);
@@ -747,7 +589,7 @@ function Home({ onAddToCart, onViewProduct, wishlist, toggleWishlist, t, theme, 
     if (sortBy === "rating") list.sort((a,b) => b.rating-a.rating);
     if (sortBy === "name") list.sort((a,b) => a.name.localeCompare(b.name));
     return list;
-  }, [search, activeCategory, sortBy]);
+  }, [search, activeCategory, sortBy, wishlist]);
 
   return (
     <div style={{ width:"100%" }}>
@@ -755,7 +597,7 @@ function Home({ onAddToCart, onViewProduct, wishlist, toggleWishlist, t, theme, 
       <div id="products-section" className="section-pad" style={{ width:"100%" }}>
         <div style={{ display:"flex", alignItems:"flex-end", justifyContent:"space-between", marginBottom:24, flexWrap:"wrap", gap:12 }}>
           <div>
-            <h2 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:24, letterSpacing:"-0.03em", color:t.text, fontFamily:"'Poppins',sans-serif" }}>All Products</h2>
+            <h2 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:24, letterSpacing:"-0.03em", color:t.text }}>{activeCategory==="All" ? "All Products" : activeCategory}</h2>
             <p style={{ color:t.muted, fontSize:12, marginTop:4, fontFamily:"'DM Sans',sans-serif", letterSpacing:"0.02em" }}>{filtered.length} items</p>
           </div>
           <select value={sortBy} onChange={e => setSortBy(e.target.value)} style={{
@@ -783,7 +625,7 @@ function Home({ onAddToCart, onViewProduct, wishlist, toggleWishlist, t, theme, 
             />
           </div>
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-            {CATEGORIES.map((cat,ci) => (
+            {[...CATEGORIES, "Saved"].map((cat) => (
               <button key={cat} onClick={() => setActiveCategory(cat)} style={{
                 background: activeCategory===cat ? t.accent : t.card,
                 color: activeCategory===cat ? t.textInverse : t.muted,
@@ -818,9 +660,9 @@ function Home({ onAddToCart, onViewProduct, wishlist, toggleWishlist, t, theme, 
 }
 
 // ─── PRODUCT DETAIL PAGE ──────────────────────────────────────────────────────
-function ProductPage({ product, onAddToCart, onBack, wishlist, toggleWishlist, t, theme, user, setShowLogin }) {
+function ProductPage({ product, onAddToCart, onBack, wishlist, toggleWishlist, t, user, setShowLogin }) {
   const [added, setAdded] = useState(false);
-  const [reviews, setReviews] = useState(SAMPLE_REVIEWS);
+  const [reviews, setReviews] = useStored("reviews-"+product.id, SAMPLE_REVIEWS);
   const [reviewText, setReviewText] = useState("");
   const [reviewRating, setReviewRating] = useState(5);
   if (!product) return null;
@@ -829,7 +671,7 @@ function ProductPage({ product, onAddToCart, onBack, wishlist, toggleWishlist, t
   const submitReview = () => {
     if (!user) { setShowLogin(true); return; }
     if (!reviewText.trim()) return;
-    setReviews(prev => [{ id:Date.now(), user:user.name, avatar:user.name[0], rating:reviewRating, text:reviewText, date:"Just now" }, ...prev]);
+    setReviews(prev => [{ id:Date.now(), user:user.name, avatar:user.name[0], rating:reviewRating, text:reviewText, date:new Date().toLocaleDateString("en-GB") }, ...prev]);
     setReviewText(""); setReviewRating(5);
   };
 
@@ -844,7 +686,7 @@ function ProductPage({ product, onAddToCart, onBack, wishlist, toggleWishlist, t
         <div className="product-grid">
         <div style={{ borderRadius:20, overflow:"hidden", background:t.card, border:`1px solid ${t.border}`, aspectRatio:"1", position:"relative" }}>
           <img src={product.image} alt={product.name} style={{ width:"100%", height:"100%", objectFit:"cover" }}/>
-          <button onClick={() => toggleWishlist(product.id)} style={{
+          <button aria-label={"Save "+product.name} aria-pressed={isWished} onClick={() => toggleWishlist(product.id)} style={{
             position:"absolute", top:16, right:16, width:40, height:40, borderRadius:"50%",
             background:"rgba(0,0,0,0.5)", backdropFilter:"blur(10px)", border:"none", cursor:"pointer",
             display:"flex", alignItems:"center", justifyContent:"center",
@@ -940,7 +782,7 @@ function ProductPage({ product, onAddToCart, onBack, wishlist, toggleWishlist, t
 function CartItem({ item, onRemove, onUpdateQty, t, index = 0 }) {
   return (
     <ScrollReveal delay={index * 0.06}>
-      <div style={{ display:"flex", alignItems:"center", gap:16, padding:16, background:t.card, border:`1px solid ${t.border}`, borderRadius:14 }}>
+      <div className="cart-item" style={{ display:"flex", alignItems:"center", gap:16, padding:16, background:t.card, border:`1px solid ${t.border}`, borderRadius:14 }}>
         <div style={{ width:72, height:72, borderRadius:10, overflow:"hidden", flexShrink:0, background:t.bg3 }}>
           <img src={item.image} alt={item.name} style={{ width:"100%", height:"100%", objectFit:"cover" }}/>
         </div>
@@ -967,7 +809,8 @@ function CartItem({ item, onRemove, onUpdateQty, t, index = 0 }) {
 }
 
 // ─── CART PAGE ────────────────────────────────────────────────────────────────
-function CartPage({ cart, onRemove, onUpdateQty, onGoHome, t, theme }) {
+function CartPage({ cart, onRemove, onUpdateQty, onGoHome, t }) {
+  const checkout = useRef(null);
   const total = cart.reduce((s,i) => s+i.price*i.qty, 0);
   const itemCount = cart.reduce((s,i) => s+i.qty, 0);
   const shipping = total >= 50000 ? 0 : 2500;
@@ -1024,11 +867,16 @@ function CartPage({ cart, onRemove, onUpdateQty, onGoHome, t, theme }) {
             <span style={{ fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:15, color:t.text }}>Total</span>
             <span style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:24, letterSpacing:"-0.02em", color:t.text }}>{"₦" + (total+shipping).toLocaleString("en-NG")}</span>
           </div>
-          <button onClick={() => alert("Checkout coming soon!")} style={{ width:"100%", background:t.accent, color:t.textInverse, border:"none", borderRadius:12, padding:14, fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:14, letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer" }}>Proceed to Checkout →</button>
+          <button onClick={() => checkout.current.showModal()} style={{ width:"100%", background:t.accent, color:t.textInverse, border:"none", borderRadius:12, padding:14, fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:14, letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer" }}>Demo checkout →</button>
           <p style={{ textAlign:"center", fontSize:11, color:t.muted, marginTop:12, display:"flex", alignItems:"center", justifyContent:"center", gap:5 }}>
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            Secure checkout
+            Preview only. No payment or delivery.
           </p>
+          <dialog ref={checkout} style={{margin:"auto",width:"min(90%,400px)",background:t.card,color:t.text,border:0,padding:26,borderRadius:16}}>
+            <h2>Demo checkout</h2>
+            <p style={{margin:"18px 0"}}>{itemCount} items · ₦{(total+shipping).toLocaleString("en-NG")} including shipping</p>
+            <p>This is a portfolio preview. No order will be sent and no money will be charged.</p>
+            <button className="action" onClick={() => checkout.current.close()}>Return to cart</button>
+          </dialog>
         </div>
       </div>
     </div>
@@ -1036,12 +884,12 @@ function CartPage({ cart, onRemove, onUpdateQty, onGoHome, t, theme }) {
 }
 
 // ─── ABOUT PAGE ───────────────────────────────────────────────────────────────
-function AboutPage({ t, theme }) {
+function AboutPage({ t }) {
   const team = [{ name:"Abiodun-Onajobi Treasure", role:"Community Lead", av:"A" },{ name:"Ajewole Priscilla", role:"Community Manager", av:"A" },{ name:"Afeez Lawal Babatunde", role:"Community Coordinator", av:"S" },{ name:"Bhadmus Mercy", role:"Lead Developer", av:"B" }];
   const values = [
     { icon:"⚡", title:"Quality First", desc:"Every product is vetted by our team before it hits the store." },
     { icon:"🚀", title:"Fast Delivery", desc:"Same-day dispatch on orders placed before 2pm." },
-    { icon:"🔒", title:"Secure Shopping", desc:"SSL encryption and trusted payment gateways only." },
+    { icon:"🔒", title:"Privacy", desc:"Try the demo checkout without entering payment information." },
     { icon:"💬", title:"Real Support", desc:"Humans respond to every ticket within 4 hours." },
   ];
   return (
@@ -1095,7 +943,7 @@ function AboutPage({ t, theme }) {
 }
 
 // ─── CONTACT PAGE ─────────────────────────────────────────────────────────────
-function ContactPage({ t, theme }) {
+function ContactPage({ t }) {
   const [form, setForm] = useState({ name:"", email:"", subject:"", message:"" });
   const [sent, setSent] = useState(false);
   const iS = { width:"100%", background:t.card, border:`1px solid ${t.border}`, borderRadius:8, padding:"12px 16px", color:t.text, fontSize:14, fontFamily:"'Poppins',sans-serif", outline:"none", transition:"border-color 0.2s" };
@@ -1118,24 +966,29 @@ function ContactPage({ t, theme }) {
           <ScrollReveal delay={0}>
             <div style={{ background:t.card, border:`1px solid ${t.border}`, borderRadius:16, padding:"48px 32px", textAlign:"center" }}>
               <div style={{ fontSize:48, marginBottom:16 }}>✅</div>
-              <h3 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:20, marginBottom:8, color:t.text }}>Message sent!</h3>
-              <p style={{ color:t.muted, fontSize:14 }}>We'll get back to you within 4 hours.</p>
-              <button onClick={() => { setSent(false); setForm({ name:"",email:"",subject:"",message:"" }); }} style={{ marginTop:20, background:t.accent, color:t.textInverse, border:"none", borderRadius:9, padding:"9px 20px", fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:12, cursor:"pointer" }}>Send Another</button>
+              <h3 style={{ fontFamily:"'Poppins',sans-serif", fontWeight:800, fontSize:20, marginBottom:8, color:t.text }}>Email draft prepared</h3>
+              <p style={{ color:t.muted, fontSize:14 }}>Send the draft from your email app. If it didn’t open, email hello@ilesa.tech directly.</p>
+              <button onClick={() => { setSent(false);  }} style={{ marginTop:20, background:t.accent, color:t.textInverse, border:"none", borderRadius:9, padding:"9px 20px", fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:12, cursor:"pointer" }}>Edit message</button>
             </div>
           </ScrollReveal>
         ) : (
           <ScrollReveal delay={0.1}>
-            <div style={{ background:t.card, border:`1px solid ${t.border}`, borderRadius:16, padding:28 }}>
+            <form onSubmit={e => {
+              e.preventDefault();
+              const body = form.message + "\n\n" + form.name + " (" + form.email + ")";
+              window.location.href = "mailto:hello@ilesa.tech?subject=" + encodeURIComponent(form.subject || "Store enquiry") + "&body=" + encodeURIComponent(body);
+              setSent(true);
+            }} style={{ background:t.card, border:`1px solid ${t.border}`, borderRadius:16, padding:28 }}>
               <div style={{ display:"flex", flexDirection:"column", gap:14 }}>
                 {[{k:"name",p:"Your name",type:"text"},{k:"email",p:"Email address",type:"email"},{k:"subject",p:"Subject",type:"text"}].map(f => (
-                  <input key={f.k} type={f.type} placeholder={f.p} value={form[f.k]} onChange={e => setForm(p=>({...p,[f.k]:e.target.value}))} style={iS}
+                  <input required={f.k!=="subject"} aria-label={f.p} key={f.k} type={f.type} placeholder={f.p} value={form[f.k]} onChange={e => setForm(p=>({...p,[f.k]:e.target.value}))} style={iS}
                     onFocus={e => e.target.style.borderColor=t.accent} onBlur={e => e.target.style.borderColor=t.border}/>
                 ))}
-                <textarea placeholder="Your message" value={form.message} onChange={e => setForm(p=>({...p,message:e.target.value}))} style={{...iS, resize:"vertical", minHeight:110}}
+                <textarea required aria-label="Message" placeholder="Your message" value={form.message} onChange={e => setForm(p=>({...p,message:e.target.value}))} style={{...iS, resize:"vertical", minHeight:110}}
                   onFocus={e => e.target.style.borderColor=t.accent} onBlur={e => e.target.style.borderColor=t.border}/>
               </div>
-              <button onClick={() => { if(form.name&&form.email&&form.message) setSent(true); }} style={{ marginTop:16, width:"100%", background:t.accent, color:t.textInverse, border:"none", borderRadius:8, padding:"13px", fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:14, letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer" }}>Send Message →</button>
-            </div>
+              <button type="submit" style={{ marginTop:16, width:"100%", background:t.accent, color:t.textInverse, border:"none", borderRadius:8, padding:"13px", fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:14, letterSpacing:"0.04em", textTransform:"uppercase", cursor:"pointer" }}>Open email app →</button>
+            </form>
           </ScrollReveal>
         )}
         <div style={{ display:"flex", flexDirection:"column", gap:14 }}>
@@ -1147,7 +1000,6 @@ function ContactPage({ t, theme }) {
                   <p style={{ fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:13, color:t.text }}>{c.label}</p>
                   {c.href ? (
                     <a href={c.href}
-                      onClick={() => { if(c.href.startsWith("mailto:") || c.href.startsWith("tel:")) window.location.href = c.href; }}
                       target={c.href.startsWith("mailto:") || c.href.startsWith("tel:") ? "_self" : "_blank"}
                       rel="noopener noreferrer"
                       style={{ fontSize:13, color:t.muted, marginTop:2, display:"block", textDecoration:"none", transition:"color 0.2s" }}
@@ -1213,8 +1065,8 @@ function Footer({ setPage, t }) {
     },
     {
       label: "Email",
-      handle: "hello@ilesa.store",
-      href: "mailto:hello@ilesa.store",
+      handle: "hello@ilesa.tech",
+      href: "mailto:hello@ilesa.tech",
       icon: (
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
@@ -1232,12 +1084,12 @@ function Footer({ setPage, t }) {
         {/* Brand */}
         <div>
           <p style={{ fontFamily:"'Poppins',sans-serif", fontWeight:900, fontSize:17, color:t.accent, marginBottom:8, letterSpacing:"-0.02em" }}>ILESA<span style={{ color:t.text }}>.</span></p>
-          <p style={{ fontSize:13, color:t.muted, lineHeight:1.7, fontFamily:"'DM Sans',sans-serif" }}>African fashion for the bold.<br/>Delivered fast from Ilesa.</p>
+          <p style={{ fontSize:13, color:t.muted, lineHeight:1.7, fontFamily:"'DM Sans',sans-serif" }}>Ilesa Tech Community merch.<br/>Portfolio demo · No live orders.</p>
         </div>
 
         {/* Store & Support */}
-        {[{ label:"Store", links:[{l:"All Products",p:"home"},{l:"About Us",p:"about"},{l:"Contact",p:"contact"}] },
-          { label:"Support", links:[{l:"Track Order",p:"contact"},{l:"Returns",p:"contact"},{l:"FAQ",p:"contact"}] }].map(col => (
+        {[{ label:"Store", links:[{l:"All Products",p:"catalog"},{l:"About Us",p:"about"},{l:"Contact",p:"contact"}] },
+          ].map(col => (
           <div key={col.label}>
             <p style={{ fontFamily:"'Poppins',sans-serif", fontWeight:700, fontSize:11, color:t.text, letterSpacing:"0.06em", textTransform:"uppercase", marginBottom:12 }}>{col.label}</p>
             <div style={{ display:"flex", flexDirection:"column", gap:7 }}>
@@ -1256,7 +1108,6 @@ function Footer({ setPage, t }) {
             {socials.map(s => (
               <a key={s.label}
                 href={s.href}
-                onClick={() => { if(s.href.startsWith("mailto:")) window.location.href = s.href; }}
                 target={s.href.startsWith("mailto:") ? "_self" : "_blank"}
                 rel="noopener noreferrer"
                 style={{ display:"flex", alignItems:"center", gap:9, textDecoration:"none", color:t.muted, fontSize:12, fontFamily:"'Poppins',sans-serif", transition:"color 0.2s" }}
@@ -1281,12 +1132,40 @@ function Footer({ setPage, t }) {
 }
 
 // ─── APP ROOT ─────────────────────────────────────────────────────────────────
+function useStored(key, initial) {
+  const storageKey = "ilesa-v1-" + key;
+  const [value, setValue] = useState(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (key === "theme") return saved === "light" ? saved : initial;
+      if (!Array.isArray(saved)) return initial;
+      if (key === "cart") return PRODUCTS.flatMap(product => {
+        const qty = saved.find(item => item.id === product.id)?.qty;
+        return Number.isSafeInteger(qty) && qty > 0 ? [{...product, qty}] : [];
+      });
+      return saved;
+    } catch { return initial; }
+  });
+  useEffect(() => {
+    try {
+      const data = key === "cart" ? value.map(({id, qty}) => ({id, qty})) : value;
+      localStorage.setItem(storageKey, JSON.stringify(data));
+    } catch { /* Storage may be disabled. Keep the in-memory state. */ }
+  }, [key, storageKey, value]);
+  return [value, setValue];
+}
+
 export default function App() {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useStored("theme", "dark");
   const t = THEMES[theme];
-  const [page, setPage] = useState("home");
-  const [cart, setCart] = useState([]);
-  const [wishlist, setWishlist] = useState([]);
+  const [page, changePage] = useState("home");
+  const setPage = next => {
+    changePage(next === "catalog" ? "home" : next);
+    window.scrollTo({top:0, behavior:"instant"});
+    if (next === "catalog") requestAnimationFrame(() => document.getElementById("products-section")?.scrollIntoView({behavior:"instant"}));
+  };
+  const [cart, setCart] = useStored("cart", []);
+  const [wishlist, setWishlist] = useStored("wishlist", []);
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [cartBouncing, setCartBouncing] = useState(false);
   const [showLogin, setShowLogin] = useState(false);
@@ -1377,7 +1256,7 @@ export default function App() {
 
         /* ── Cart layout: side-by-side → stacked ── */
         .cart-grid { display: grid; grid-template-columns: 1fr min(340px,100%); gap: 24px; align-items: start; }
-        @media(max-width:680px){
+        @media(max-width:880px){
           .cart-grid { grid-template-columns: 1fr; }
         }
 
@@ -1441,8 +1320,24 @@ export default function App() {
         .products-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:20px; }
         @media(max-width:480px){ .products-grid { grid-template-columns:repeat(2,1fr); gap:10px; } }
 
+        .featured {position:absolute;right:6vw;top:16%;width:31%;border-radius:24px;transform:rotate(5deg)}
+        @media(max-width:1040px){.featured{display:none}}
+        #products-section{scroll-margin-top:80px}
+        dialog::backdrop{background:#000a}
+        .action{background:${t.accent};color:${t.textInverse};padding:12px 18px;border:0;border-radius:9px;font-weight:bold;margin-top:18px}
+        button{cursor:pointer}
+        .product-card:focus-within{outline:2px solid ${t.accent}}
+
+        @media(max-width:480px){
+          .cart-item{gap:8px!important;padding:10px!important;flex-wrap:wrap}
+          .products-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+          .product-card button{min-height:32px}
+          input,textarea,select{font-size:16px!important}
+        }
+        @media(prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}
+
         /* ── Input & select base ── */
-        input::placeholder, textarea::placeholder { color: rgba(130,130,150,0.6); }
+        input::placeholder, textarea::placeholder { color: inherit; opacity:.65; }
         button:focus-visible { outline: 2px solid #afe507; outline-offset:2px; }
       `}</style>
 
@@ -1452,8 +1347,8 @@ export default function App() {
 
         <main style={{ flex:1, width:"100%" }}>
           {page==="home" && <Home onAddToCart={addToCart} onViewProduct={viewProduct} wishlist={wishlist} toggleWishlist={toggleWishlist} t={t} theme={theme} setPage={setPage}/>}
-          {page==="product" && <ProductPage product={selectedProduct} onAddToCart={addToCart} onBack={() => setPage("home")} wishlist={wishlist} toggleWishlist={toggleWishlist} t={t} theme={theme} user={user} setShowLogin={setShowLogin}/>}
-          {page==="cart" && <CartPage cart={cart} onRemove={removeFromCart} onUpdateQty={updateQty} onGoHome={() => setPage("home")} t={t} theme={theme}/>}
+          {page==="product" && <ProductPage product={selectedProduct} onAddToCart={addToCart} onBack={() => setPage("catalog")} wishlist={wishlist} toggleWishlist={toggleWishlist} t={t} theme={theme} user={user} setShowLogin={setShowLogin}/>}
+          {page==="cart" && <CartPage cart={cart} onRemove={removeFromCart} onUpdateQty={updateQty} onGoHome={() => setPage("catalog")} t={t} theme={theme}/>}
           {page==="about" && <AboutPage t={t} theme={theme}/>}
           {page==="contact" && <ContactPage t={t} theme={theme}/>}
         </main>
